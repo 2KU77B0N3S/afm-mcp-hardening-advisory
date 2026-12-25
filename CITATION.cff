@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you reference this architecture whitepaper, threat model, or hardening checklist, please cite it using the metadata below."
+type: report
+title: "Remote-Steered On-Device LLM Inference and Agentic Tool Execution on Apple Platforms: Trust Boundaries, Composition Risks, and Hardening Controls"
+abstract: "Vendor-neutral technical architecture whitepaper and hardening advisory analyzing trust boundaries, prompt-injection escalation paths, protocol downgrade surfaces in MCP Swift SDK 1.0 (2026-07-28 vs. 2025-11-25), and mandatory engineering controls for iOS and macOS applications integrating Apple's on-device FoundationModels framework with remote orchestrators."
+authors:
+  - family-names: "Fellner"
+    given-names: "Thomas"
+    email: "home@thomas-fellner.com"
+    affiliation: "Independent Security Researcher"
+    country: "AT"
+version: "1.0.0"
+date-released: "2026-12-25"
+license: "CC-BY-4.0"
+keywords:
+  - "Apple Intelligence"
+  - "FoundationModels"
+  - "SystemLanguageModel"
+  - "Model Context Protocol"
+  - "MCP Swift SDK"
+  - "On-Device LLM Security"
+  - "Agentic AI"
+  - "Prompt Injection"
+  - "iOS Security Architecture"

@@ -1,0 +1,18 @@
+# Local AI deployment runbook (keep untracked in public GitHub repository)
+AI_GITHUB_CLI_DEPLOYMENT.md
+
+# macOS / Windows OS metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Xcode / SwiftPM artifacts
+.build/
+.swiftpm/
+DerivedData/
+*.xcodeproj
+*.xcworkspace
+
+# Editor directories
+.vscode/
+.idea/
